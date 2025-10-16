@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Tragedy</name>
+		<description>Bards of the College of Tragedy find the beauty and power in sorrow, weaving despair into dramatic and devastating art.</description>
+		<author url="https://www.darringtonpress.com/taldorei-campaign-setting-reborn/">Tal'Dorei Campaign Setting Reborn (Homebrew conversion)</author>
+		<update version="1.0.0">
+			<file name="bard-collegeoftragedy.xml" url="https://example.com/bard-collegeoftragedy.xml" />
+		</update>
+	</info>
+
+	<element name="College of Tragedy" type="Archetype" source="Tal'Dorei Campaign Setting Reborn" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY">
+		<supports>Bard College</supports>
+		<description>
+			<p>Not all grand stories conclude in triumphant victory. Many tales end with death and despair, and bards of the College of Tragedy know that sorrow and pathos are emotions just as potent as joy and delight. These bards specialize in the power of tragic storytelling, weaving words and spells together to dramatic and devastating effect.</p>
+			<div element="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_POETRY_IN_MISERY" />
+			<div element="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_SORROWFUL_FATE" />
+			<div element="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_TALE_OF_HUBRIS" />
+			<div element="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_UNSTOPPABLE" />
+			<div element="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_NIMBUS_OF_PATHOS" />
+		</description>
+		<sheet display="false">
+			<description>Bards of the College of Tragedy find the beauty and power in sorrow, weaving despair into dramatic and devastating art.</description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_POETRY_IN_MISERY" level="3" />
+			<grant type="Archetype Feature" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_SORROWFUL_FATE" level="3" />
+			<grant type="Archetype Feature" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_TALE_OF_HUBRIS" level="6" />
+			<grant type="Archetype Feature" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_UNSTOPPABLE" level="6" />
+			<grant type="Archetype Feature" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_NIMBUS_OF_PATHOS" level="14" />
+		</rules>
+	</element>
+
+	<!-- LEVEL 3 FEATURES -->
+	<element name="Poetry in Misery" type="Archetype Feature" source="Tal'Dorei Campaign Setting Reborn" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_POETRY_IN_MISERY">
+		<description>
+			<p>When you join the College of Tragedy at 3rd level, you learn to harness the beauty in failure, finding inspiration in even the direst twists of fate. Whenever you or an ally within 30 feet of you rolls a 1 on the d20 for an attack roll, an ability check, or a saving throw, you can use your reaction to soliloquize and regain one expended use of your Bardic Inspiration feature.</p>
+		</description>
+		<sheet>
+			<description>When you or an ally within 30 ft rolls a natural 1, you can use your reaction to regain one expended Bardic Inspiration.</description>
+		</sheet>
+	</element>
+
+	<element name="Sorrowful Fate" type="Archetype Feature" source="Tal'Dorei Campaign Setting Reborn" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_SORROWFUL_FATE">
+		<description>
+			<p>Starting at 3rd level, when you or an ally you can see forces a creature to make a saving throw, you can expend one use of Bardic Inspiration to change the type of saving throw to a Charisma save instead.</p>
+			<p>If the target fails, roll your Bardic Inspiration die. The target takes psychic damage equal to the roll and is plagued with regret for 1 minute. If the target is reduced to 0 hit points during this time and can speak, it utters darkly poetic last words before dying.</p>
+			<p>Once you use this feature, you can’t use it again until you finish a short or long rest.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Use Bardic Inspiration to change an enemy’s saving throw to Charisma. On a failed save, it takes psychic damage equal to your Bardic Inspiration die and is wracked with regret for 1 minute.</description>
+		</sheet>
+	</element>
+
+	<!-- LEVEL 6 FEATURES -->
+	<element name="Tale of Hubris" type="Archetype Feature" source="Tal'Dorei Campaign Setting Reborn" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_TALE_OF_HUBRIS">
+		<description>
+			<p>At 6th level, when a creature scores a critical hit against you or an ally within 60 feet that you can see, you can use your reaction and expend one use of Bardic Inspiration to target that creature and evoke their downfall. For 1 minute, any weapon attack against that target scores a critical hit on a roll of 18–20.</p>
+			<p>At 14th level, the critical hit range increases to 17–20.</p>
+		</description>
+		<sheet usage="Reaction">
+			<description>When a creature crits you or an ally, expend Bardic Inspiration: attacks against it crit on 18–20 for 1 minute (17–20 at level 14).</description>
+		</sheet>
+	</element>
+
+	<element name="Unstoppable" type="Archetype Feature" source="Tal'Dorei Campaign Setting Reborn" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_UNSTOPPABLE">
+		<description>
+			<p>Also at 6th level, when you make an attack roll or saving throw, you can gain a +10 bonus to the roll. The next attack roll or saving throw you make takes a −10 penalty. If not used, the penalty fades when you finish a short or long rest.</p>
+			<p>You can’t use this feature again until you finish a short or long rest, or until you are reduced to 0 hit points.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Gain +10 to an attack roll or saving throw; your next such roll has −10. You regain use after a short or long rest or when reduced to 0 HP.</description>
+		</sheet>
+	</element>
+
+	<!-- LEVEL 14 FEATURE -->
+	<element name="Nimbus of Pathos" type="Archetype Feature" source="Tal'Dorei Campaign Setting Reborn" id="ID_HB_TCS_BARD_COLLEGEOFTRAGEDY_NIMBUS_OF_PATHOS">
+		<description>
+			<p>At 14th level, you can touch a willing creature as an action and empower it with tragic heroism. For 1 minute, the creature is surrounded by mournful music and ghostly singing, gaining the following effects:</p>
+			<ul>
+				<li>+4 bonus to AC</li>
+				<li>Advantage on attack rolls and saving throws</li>
+				<li>Deals an extra 1d10 radiant damage with weapon or spell attacks</li>
+				<li>Attacks against it crit on 18–20</li>
+			</ul>
+			<p>When this effect ends, the creature drops to 0 hit points and is dying. Once you use this feature, you can’t use it again until you finish a long rest.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Touch a willing creature; for 1 minute it gains +4 AC, advantage on attacks/saves, +1d10 radiant damage on hits, and enemies crit it on 18–20. When it ends, it drops to 0 HP.</description>
+		</sheet>
+	</element>
+
+	<!-- INTERNAL FEATURE REPLACEMENTS -->
+	<element name="Poetry in Misery Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_BARD_COLLEGEOFTRAGEDY_POETRY_IN_MISERY" />
+	<element name="Sorrowful Fate Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_BARD_COLLEGEOFTRAGEDY_SORROWFUL_FATE" />
+	<element name="Tale of Hubris Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_BARD_COLLEGEOFTRAGEDY_TALE_OF_HUBRIS" />
+	<element name="Unstoppable Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_BARD_COLLEGEOFTRAGEDY_UNSTOPPABLE" />
+	<element name="Nimbus of Pathos Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_BARD_COLLEGEOFTRAGEDY_NIMBUS_OF_PATHOS" />
+</elements>
